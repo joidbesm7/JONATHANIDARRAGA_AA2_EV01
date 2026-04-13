@@ -1,0 +1,9 @@
+{
+    "java.project.sourcePaths": [
+        "src"
+    ],
+    "java.project.referencedLibraries": [
+        "lib\\mysql-connector-j-9.6.0.jar",
+        "c:\\Users\\hp\\Documents\\JONATHAN IDARRAGA\\FASE 3 EJECUCION\\EVIDENCIAS DE LA TECNICA\\Software3Verdes\\lib\\mysql-connector-j-9.6.0.jar"
+    ]
+}
